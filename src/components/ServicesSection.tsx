@@ -4,8 +4,21 @@ import img2 from "@assets/services.png";
 
 export default function ServicesSection() {
   return (
-    <section className="py-5" id="about" style={{ backgroundColor: "#f0f4f8" }}>
-      <Container>
+    <section className="py-5" id="about" style={{ backgroundColor: "#f0f4f8", position: "relative", overflow: "hidden" }}>
+      <div style={{
+        position: "absolute",
+        top: "50%",
+        right: "-80px",
+        transform: "translateY(-50%)",
+        width: 300,
+        height: 300,
+        borderRadius: "50%",
+        background: "rgba(142, 173, 213, 0.3)",
+        filter: "blur(70px)",
+        pointerEvents: "none",
+        zIndex: 0,
+      }} />
+      <Container style={{ position: "relative", zIndex: 1 }}>
         <Row className="align-items-center gy-4 mb-5 pb-3">
           <Col xs={12} lg={5}>
             <div style={{ height: 320, backgroundImage: `url(${img1})`, backgroundRepeat: "no-repeat", backgroundSize: "71%", backgroundPosition: "0% 92%" }} />

@@ -10,9 +10,7 @@ body {
 .hero-section {
   background: white;
   min-height: 90vh;
-  position: relative;
-  box-shadow: -221px -324px 306px -20px rgba(142, 173, 213, 0.24);
-  
+  position: relative;  
 }
 
 .slider-track {
