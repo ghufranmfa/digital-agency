@@ -1,0 +1,202 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f0f4f8;
+  color: #1a202c;
+}
+
+.hero-section {
+  background: white;
+  min-height: 90vh;
+  position: relative;
+  box-shadow: -221px -324px 306px -20px rgba(142, 173, 213, 0.24);
+  
+}
+
+.slider-track {
+  overflow: hidden;
+}
+
+.slider-cards-wrapper {
+  display: flex;
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
+}
+
+.slider-card-item {
+  flex: 0 0 33.333%;
+  padding: 0 12px;
+}
+
+@media (max-width: 767.98px) {
+  .slider-card-item {
+    flex: 0 0 100%;
+    padding: 0 8px;
+  }
+}
+
+.slider-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #c8d6e5;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+
+.slider-dot.active {
+  background-color: #5b82a6;
+}
+
+.slider-nav-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid #c8d6e5;
+  background: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8eadd5;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+}
+
+.slider-nav-btn:hover {
+  background-color: #e2ecf4;
+}
+
+.slider-nav-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.feature-arrow {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 0px solid #c8d6e5;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #1a202c;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.cta-card {
+  border-radius: 20px;
+  background-color: rgba(246, 246, 246, 1);
+  width: 1065px;
+  height: 450px;
+  top: 2919px;
+  left: 188px;
+}
+
+.btn-contact {
+  background-color: #9eb8cc;
+  color: #fff;
+  border: none;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.trusted-row {
+  background: rgba(246, 246, 246, 1);
+  border-radius: 8px;
+}
+
+.brand-logo {
+  opacity: 0.75;
+  transition: opacity 0.2s;
+}
+
+.brand-logo:hover {
+  opacity: 1;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  color: rgba(39, 45, 56, 1);
+  text-transform: uppercase;
+}
+.footer-title{
+  color: rgba(39, 45, 56, 1);
+    font-weight: 700 !important;
+}
+.footer-links a:hover {
+  color: rgba(39, 45, 56, 1);
+}
+.footer-section {
+  background-color: rgba(246, 246, 246, 1);
+  color: #bdc3c7;
+  width: 1440px;
+  height: 443pxn;
+  top: 3505px;
+}
+
+.footer-section a {
+  color: rgba(39, 45, 56, 1);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-copyright {
+  background-color: rgba(246, 246, 246, 1);
+  color: rgba(39, 45, 56, 1);
+  font-size: 0.85rem;
+}
+
+.navbar-brand-text {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #1a202c !important;
+}
+
+.nav-link-item {
+  font-size: 0.9rem;
+  color: #4a5568 !important;
+  transition: color 0.2s;
+}
+
+.nav-link-item:hover {
+  color: #1a202c !important;
+}
+
+.testimonial-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: rgba(246, 246, 246, 1);
+  text-align: center;
+  width: 345px;
+  height: 334px;
+  top: 2385px;
+  left: 188px;
+}
+
+.testimonial-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+#root section{
+  background-color: transparent !important;
+}
+#root{
+  background-color: white;
+}
